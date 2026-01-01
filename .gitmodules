@@ -1,0 +1,3 @@
+[submodule "lift-splat-shoot"]
+	path = lift-splat-shoot
+	url = https://github.com/nv-tlabs/lift-splat-shoot.git
